@@ -1,20 +1,20 @@
 {
-  "name": "rez_next",
-  "package": "rez-next",
-  "version": "1.0.0",
-  "title": "مكتبة rez_next — مكتبة rez للغة APL للغة APL",
-  "description": "مكتبة rez للغة APL. كلمات عربية للغة APL تلف حزمة rez.",
-  "entry": "rez_next_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rez-next"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rez_next"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rez_next"
+ "name": "rez_next",
+ "package": "rez-next",
+ "version": "1.0.0",
+ "title": "مكتبة rez_next للغة APL",
+ "description": "مكتبة rez للغة APL. كلمات عربية للغة APL تلف حزمة rez.",
+ "entry": "rez_next_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rez-next"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rez_next"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rez_next"
 }
